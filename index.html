@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dev Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+  <nav>
+    <h1>Dev Dashboard</h1>
+    <button class="theme-toggle" onclick="toggleTheme()">🌓 Theme</button>
+  </nav>
+
+  <section>
+    <h2>Sorting Visualizer</h2>
+<div id="bars"></div>
+<select id="algo">
+  <option value="bubble">Bubble Sort</option>
+  <option value="selection">Selection Sort</option>
+  <option value="insertion">Insertion Sort</option>
+</select>
+<button onclick="generateBars()">Generate</button>
+<button onclick="runSelectedSort()">Sort</button>
+
+  </section>
+
+  <section>
+    <h2>Typing Speed Test</h2>
+    <p id="sentence">The quick brown fox jumps over the lazy dog</p>
+    <input type="text" id="typed" placeholder="Start typing..." />
+    <p id="result"></p>
+  </section>
+
+  <section>
+    <h2>Quiz App</h2>
+    <p id="quizQuestion">What does HTML stand for?</p>
+    <input type="text" id="quizAnswer" placeholder="Your answer..." />
+    <button onclick="checkAnswer()">Submit</button>
+    <p id="quizResult"></p>
+  </section>
+
+  <section>
+    <h2>Weather App</h2>
+    <input type="text" id="city" placeholder="Enter city..." />
+    <button onclick="getWeather()">Get Weather</button>
+    <p id="weather"></p>
+  </section>
+
+  <section>
+    <h2>GitHub Stats</h2>
+    <input type="text" id="githubUser" placeholder="Enter GitHub username..." />
+    <button onclick="fetchGitHubStats()">Fetch</button>
+    <pre id="githubOutput"></pre>
+  </section>
+
+  <section>
+    <h2>Weekly Goal Tracker</h2>
+    <input type="text" id="goalInput" placeholder="Enter a goal..." />
+    <button onclick="addGoal()">Add Goal</button>
+    <ul id="goalList"></ul>
+  </section>
+
+  <section id="codeplay">
+    <h2>Code Practice Playground</h2>
+    <p id="questionText">Loading question...</p>
+    <select id="lang">
+      <option value="cpp">C++</option>
+      <option value="python">Python</option>
+      <option value="javascript">JavaScript</option>
+    </select>
+    <textarea id="code" rows="12">// write your code here</textarea>
+    <button onclick="runCode()">▶️ Run</button>
+    <h3>Output:</h3>
+    <pre id="output">...</pre>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
